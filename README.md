@@ -1,6 +1,6 @@
 # Intelligent Pathfinding with Dijkstra and A*
 
-[![Intelligent Pathfinding: four search algorithms on a weighted grid](docs/media/banner-dark.png)](https://emir.crazhub.com/projects/intelligent-pathfinding/)
+[![Intelligent Pathfinding: four search algorithms on a weighted grid](docs/media/banner-og-dark.png)](https://emir.crazhub.com/projects/intelligent-pathfinding/)
 
 <p align="center">
   <a href="https://emir.crazhub.com/projects/intelligent-pathfinding/"><b>▶ Try it in your browser</b></a>
@@ -95,16 +95,16 @@ Key findings:
 
 <table>
   <tr>
-    <td><img src="results/figures/fig_sweep1_nodes_vs_size.png" alt="Nodes expanded vs grid size"></td>
-    <td><img src="results/figures/fig_sweep4_weight_tradeoff.png" alt="Weighted A* trade-off between nodes and cost"></td>
+    <td><img src="docs/media/figures-dark/fig_sweep1_nodes_vs_size.png" alt="Nodes expanded vs grid size"></td>
+    <td><img src="docs/media/figures-dark/fig_sweep4_weight_tradeoff.png" alt="Weighted A* trade-off between nodes and cost"></td>
   </tr>
   <tr>
     <td align="center">Sweep 1: nodes expanded vs grid size</td>
     <td align="center">Sweep 4: Weighted A* speed / quality trade-off</td>
   </tr>
   <tr>
-    <td><img src="results/figures/fig_sweep3_heuristics.png" alt="Heuristics and connectivity"></td>
-    <td><img src="results/figures/fig_sweep5_map_terrain.png" alt="Map type and terrain"></td>
+    <td><img src="docs/media/figures-dark/fig_sweep3_heuristics.png" alt="Heuristics and connectivity"></td>
+    <td><img src="docs/media/figures-dark/fig_sweep5_map_terrain.png" alt="Map type and terrain"></td>
   </tr>
   <tr>
     <td align="center">Sweep 3: heuristic × connectivity</td>
@@ -112,7 +112,7 @@ Key findings:
   </tr>
 </table>
 
-Sweep 2 (runtime vs obstacle density) is in [`results/figures/fig_sweep2_runtime_vs_density.png`](results/figures/fig_sweep2_runtime_vs_density.png). All tables are in [`results/tables/`](results/tables/), raw per-run data in `results/*.csv`.
+Sweep 2 (runtime vs obstacle density) is in [`fig_sweep2_runtime_vs_density.png`](docs/media/figures-dark/fig_sweep2_runtime_vs_density.png). All tables are in [`results/tables/`](results/tables/), raw per-run data in `results/*.csv`.
 
 | Sweep | Config | Varies |
 |---|---|---|
@@ -180,7 +180,7 @@ The committed CSVs were produced on an Apple M2 Pro, 16 GB RAM, macOS, Python 3.
 | `experiments/benchmark.py` | Runs a sweep from `configs/`, writes CSV to `results/` | Sobaan |
 | `notebooks/analysis.ipynb` | All tables and figures, read only from `results/` | Sobaan |
 | `tests/` | pytest, run by CI on every pull request | Emir |
-| `docs/media/` | Banner and GIFs from the web demo used in this README | Emir |
+| `docs/media/` | README media: banner and GIFs from the web demo, dark copies of the figures (the originals in `results/figures/` stay light for the report) | Emir |
 
 ## Using the code
 
