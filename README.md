@@ -1,6 +1,6 @@
 # Intelligent Pathfinding with Dijkstra and A*
 
-[![Intelligent Pathfinding: four search algorithms on a weighted grid](docs/media/banner.png)](https://emir.crazhub.com/projects/intelligent-pathfinding/)
+[![Intelligent Pathfinding: four search algorithms on a weighted grid](docs/media/banner-dark.png)](https://emir.crazhub.com/projects/intelligent-pathfinding/)
 
 <p align="center">
   <a href="https://emir.crazhub.com/projects/intelligent-pathfinding/"><b>▶ Try it in your browser</b></a>
@@ -24,19 +24,19 @@ An agent has to find the cheapest route through a 2D grid with walls, terrain of
 
 Pick an algorithm and heuristic, draw walls, move the start and goal, and replay the search step by step. Below, Dijkstra floods almost the whole 41 × 41 map, then A* with the octile heuristic finds a path of the same cost while expanding a narrow band toward the goal.
 
-![Explore mode: Dijkstra, then A*, on the same 41×41 map](docs/media/web-explore.gif)
+![Explore mode: Dijkstra, then A*, on the same 41×41 map](docs/media/web-explore-dark.gif)
 
 ### Compare: race all four on the same map
 
 All four planners run on the same weighted-terrain map with the same start and goal. The table reports cost, nodes expanded, peak frontier and time, and how far each cost is above the optimum (Δ).
 
-![Compare mode: Dijkstra, A*, Greedy and Weighted A* side by side](docs/media/web-compare.gif)
+![Compare mode: Dijkstra, A*, Greedy and Weighted A* side by side](docs/media/web-compare-dark.gif)
 
 ### Dynamic: moving obstacles and replanning
 
 The agent (orange) walks its route while obstacles (purple) random-walk or patrol. When one blocks the path, the agent waits a tick and replans from the cell it is standing on.
 
-![Dynamic mode: the agent replans around moving obstacles](docs/media/web-dynamic.gif)
+![Dynamic mode: the agent replans around moving obstacles](docs/media/web-dynamic-dark.gif)
 
 The same three modes exist in the desktop pygame visualiser (`python -m pathfinding.viz`), see [Visualiser controls](#visualiser-controls).
 
