@@ -1,6 +1,6 @@
 # Intelligent Pathfinding with Dijkstra and A*
 
-[![Intelligent Pathfinding: Dijkstra, A*, Weighted A*, Greedy on a weighted grid](docs/media/banner.png)](https://emir.crazhub.com/projects/intelligent-pathfinding/)
+[![Intelligent Pathfinding: four search algorithms on a weighted grid](docs/media/banner.png)](https://emir.crazhub.com/projects/intelligent-pathfinding/)
 
 <p align="center">
   <a href="https://emir.crazhub.com/projects/intelligent-pathfinding/"><b>▶ Try it in your browser</b></a>
